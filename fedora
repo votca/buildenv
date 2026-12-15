@@ -25,6 +25,7 @@ RUN dnf -y install dnf5-plugins && \
     dnf config-manager setopt fedora-cisco-openh264.enabled=0 && \
     dnf clean all
 
+
 RUN ( dnf -y update || dnf -y update ) && \
     dnf -y install \
       make cmake valgrind git gcc-c++ expat-devel fftw-devel boost-devel txt2tags ccache procps-ng gnuplot-minimal psmisc vim-minimal clang llvm compiler-rt \
